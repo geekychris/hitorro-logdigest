@@ -39,3 +39,6 @@ Thumbs.db
 processed/
 output/
 summaries/
+
+# Local Maven repository used by the Jenkins build
+.mvn-repo/
